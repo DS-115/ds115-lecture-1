@@ -1,0 +1,17 @@
+---
+title: "Lecture 1: What is Data Science, and why is it so broad?"
+subtitle: "DS 115: Exploring Data Science · Lecture 1 of 6"
+---
+
+## About this lecture
+
+An introduction to the field of data science and why the field spans so many areas of work and study.
+
+**[Open the lecture slides →](slides/day1.html)**
+
+## In the course
+
+**DS 115: Exploring Data Science** is a six-lecture course. This is Lecture 1 of 6.
+
+- [DS 115 course home](https://DS-115.github.io/ds115/)
+- Next: [Lecture 2 — From Observations to Answers](https://DS-115.github.io/ds115-lecture-2/)
